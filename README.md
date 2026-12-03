@@ -2,7 +2,7 @@
 
 > **EN:** An installable, offline-capable Persian (RTL) PWA for project, task, contact, finance and formal-letter management, with multi-user login (password + fingerprint), a Jalali calendar, and a built-in voice/text AI assistant. No backend required; data stays on the device.
 
-نسخه زنده: **https://spbconex-sketch.github.io/ap/**
+نسخه زنده: **https://spbconex-sketch.github.io/banagar/**
 
 ## امکانات
 - **ورود امن:** نام کاربری و رمز (PBKDF2)، اثر انگشت (WebAuthn)، قفل خودکار، محدودیت تلاش ناموفق
